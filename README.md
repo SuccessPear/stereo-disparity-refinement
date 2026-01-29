@@ -104,8 +104,7 @@ python calicam.py
 
 ### Controls
 - Use the provided trackbars to adjust stereo and rectification parameters.
-- Press **3** to visualize the 3D point cloud.
-- Press **q** or **ESC** to exit.
+- Close the 3D window of original method to open the proprosed method
 
 ## 8. References
 
