@@ -1,0 +1,11 @@
+name: stereo-vision
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - numpy
+  - matplotlib
+  - pyyaml
+  - opencv
+  - open3d
